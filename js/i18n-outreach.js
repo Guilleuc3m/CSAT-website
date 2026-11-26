@@ -76,7 +76,7 @@
     "out.dl": "Descargar",
     "out.mat.author": "Autor",
     "out.mat.funder": "Financiación",
-    "out.funder.text": "Esta página de divulgación y los materiales educativos #4 a #6 se han creado con financiación del CITT-Espacio («Clúster de Innovación Tecnológica y Talento en tecnologías del Espacio») de la Comunidad de Madrid (CAM).",
+    "out.funder.text": "Esta página de divulgación y los materiales educativos #1 y #4 a #6 se han creado con financiación del CITT-Espacio («Clúster de Innovación Tecnológica y Talento en tecnologías del Espacio») de la Comunidad de Madrid (CAM).",
 
     /* ------------------------------------------------------------- activities */
     "out.act.h": "Actividades",
@@ -92,6 +92,8 @@
     "out.f.title": "Título",
     "out.f.speaker": "Ponente",
     "out.f.staff": "Equipo",
+    "out.f.more": "Más información",
+    "out.li": "Publicación en LinkedIn",
     "out.f.part": "Participantes",
     "out.organizer": "organizador",
     "out.spain": "España",
