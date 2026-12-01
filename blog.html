@@ -8,7 +8,7 @@
   <link rel="icon" type="image/png" sizes="256x256" href="images/logo/favicon.png">
   <link rel="apple-touch-icon" href="images/logo/apple-touch-icon.png">
   <title>News — CSAT | UC3M</title>
-  <meta name="description" content="CSAT — Center for Space Technology and nano/micro SATellites at UC3M.">
+  <meta name="description" content="News from the CSAT: outreach activities, projects, ST3LLARsat1 and facilities at UC3M.">
   <script>
     (function () {
       try {
@@ -22,6 +22,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/pages/news.css">
   <!-- UC3M web analytics + cookie banner (Google Tag Manager / Didomi), provided by UC3M -->
   <script src="https://adv-web-svc.uc3m.es/uc3m_install.js"></script>
   <link rel="stylesheet" href="https://adv-web-svc.uc3m.es/uc3m_install.css">
@@ -84,11 +85,11 @@
         <div class="nav-item" data-nav="outreach">
           <a class="nav-link" href="outreach.html" data-i18n="nav.outreach">Outreach</a>
         </div>
-        <div class="nav-item" data-nav="contact">
-          <a class="nav-link" href="contact.html" data-i18n="nav.contact">Contact</a>
-        </div>
         <div class="nav-item" data-nav="blog">
           <a class="nav-link" href="blog.html" data-i18n="nav.blog">News</a>
+        </div>
+        <div class="nav-item" data-nav="contact">
+          <a class="nav-link" href="contact.html" data-i18n="nav.contact">Contact</a>
         </div>
       </nav>
       <div class="header-controls">
@@ -107,15 +108,27 @@
   </header>
 
   <main class="page-top">
-    <section class="page-hero" style="min-height:52vh;display:grid;place-items:center">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="page-hero">
       <div class="container">
-        <span class="eyebrow" data-i18n="soon.eyebrow">Coming soon</span>
+        <span class="eyebrow" data-i18n="news.eyebrow">What’s new at the CSAT</span>
         <h1 data-i18n="nav.blog">News</h1>
-        <p class="lead mx-auto" style="margin-inline:auto" data-i18n="soon.body">This section is being prepared and will be available shortly.</p>
-        <div class="hero__cta" style="display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;margin-top:1.6rem">
-          <a class="btn btn-primary" href="index.html" data-i18n="soon.home">Back to home</a>
-          <a class="btn btn-ghost" href="contact.html" data-i18n="soon.contact">Contact us</a>
+        <p class="lead mx-auto" data-i18n="news.lead">Activities, projects and milestones from the Center for Space Technology and nano/micro SATellites.</p>
+      </div>
+    </section>
+
+    <!-- ===================== NEWS LIST =====================
+         Cards are drawn by js/pages/news.js from js/news-data.js (one entry per article). -->
+    <section class="section news-section">
+      <div class="container">
+        <div class="news-toolbar">
+          <div class="news-chips" data-news-chips role="group" aria-label="Topic" data-i18n-attr="aria-label:news.filter.label"></div>
+          <span class="news-count" data-news-count aria-live="polite"></span>
         </div>
+        <div class="news-list" data-news-list></div>
+        <noscript><p class="news-empty">This page needs JavaScript to list the news. <a href="news-semana-ciencia-2026.html">Latest article</a></p></noscript>
+        <div class="news-more" data-news-more hidden><button type="button" class="btn btn-ghost"></button></div>
       </div>
     </section>
   </main>
@@ -150,12 +163,15 @@
       <div class="container">
         <span data-i18n="footer.copyright">© 2026 Universidad Carlos III de Madrid — CSAT. All rights reserved.</span>
         <span class="footer-legal"><a href="https://uc3m.es/inicio/informacion-legal/politica-cookies" target="_blank" rel="noopener" data-i18n="footer.cookies">Cookie policy</a> · csat.uc3m.es</span>
-        <p class="footer-credit" data-i18n-html="footer.credit">Content created by <a href="https://aero.uc3m.es/people/andres-marcos-esteban/" target="_blank" rel="noopener">Andrés Marcos Esteban</a>. Web implementation and organization by Guillermo Toledo Aponte, with the assistance of <a href="https://www.anthropic.com/claude" target="_blank" rel="noopener">Claude</a> (Anthropic, AI) in the web implementation.</p>
+        <p class="footer-credit" data-i18n-html="footer.credit">Content created by Andrés Marcos Esteban. Web implementation and organization by Guillermo Toledo Aponte, with the assistance of Claude (Anthropic, AI) in the web implementation.</p>
       </div>
     </div>
   </footer>
 
   <script src="js/i18n.js"></script>
+  <script src="js/i18n-news.js"></script>
   <script src="js/global.js"></script>
+  <script src="js/news-data.js"></script>
+  <script src="js/pages/news.js"></script>
 </body>
 </html>

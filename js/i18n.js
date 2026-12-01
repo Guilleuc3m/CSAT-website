@@ -36,7 +36,7 @@
       "footer.address": "Universidad Carlos III de Madrid · Leganés, Spain",
       "footer.copyright": "© 2026 Universidad Carlos III de Madrid — CSAT. All rights reserved.",
       "footer.cookies": "Cookie policy",
-      "footer.credit": "Content created by <a href=\"https://aero.uc3m.es/people/andres-marcos-esteban/\" target=\"_blank\" rel=\"noopener\">Andrés Marcos Esteban</a>. Web implementation and organization by Guillermo Toledo Aponte, with the assistance of <a href=\"https://www.anthropic.com/claude\" target=\"_blank\" rel=\"noopener\">Claude</a> (Anthropic, AI) in the web implementation.",
+      "footer.credit": "Content created by Andrés Marcos Esteban. Web implementation and organization by Guillermo Toledo Aponte, with the assistance of Claude (Anthropic, AI) in the web implementation.",
       "footer.banner": "Reaching for orbit",
 
       /* --- "coming soon" stub pages --- */
@@ -84,6 +84,7 @@
       "team.role.faculty": "Faculty Member",
       "team.role.director": "Director",
       "team.role.staff": "Laboratory Staff",
+      "team.prog": "Young Researchers Programme 2025 (Programa de Jóvenes Investigadores 2025)",
       "team.linkedin": "LinkedIn profile",
       "team.email": "Send email",
       "team.note": "Some contact links are still being added.",
@@ -175,7 +176,7 @@
       "footer.address": "Universidad Carlos III de Madrid · Leganés, España",
       "footer.copyright": "© 2026 Universidad Carlos III de Madrid — CSAT. Todos los derechos reservados.",
       "footer.cookies": "Política de cookies",
-      "footer.credit": "Contenido creado por <a href=\"https://aero.uc3m.es/people/andres-marcos-esteban/\" target=\"_blank\" rel=\"noopener\">Andrés Marcos Esteban</a>. Implementación web y organización a cargo de Guillermo Toledo Aponte, con la ayuda de <a href=\"https://www.anthropic.com/claude\" target=\"_blank\" rel=\"noopener\">Claude</a> (Anthropic, IA) en la implementación web.",
+      "footer.credit": "Contenido creado por Andrés Marcos Esteban. Implementación web y organización a cargo de Guillermo Toledo Aponte, con la ayuda de Claude (Anthropic, IA) en la implementación web.",
       "footer.banner": "Rumbo a la órbita",
 
       "soon.eyebrow": "Próximamente",
@@ -623,6 +624,7 @@
       "team.role.director": "Director",
       "team.role.faculty": "Miembro del profesorado",
       "team.role.staff": "Investigador y personal de laboratorio",
+      "team.prog": "Programa de Jóvenes Investigadores 2025",
       "team.linkedin": "Perfil de LinkedIn",
       "team.email": "Enviar correo",
 

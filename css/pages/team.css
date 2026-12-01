@@ -68,4 +68,12 @@
 .member__links a.is-inactive { cursor: default; pointer-events: none; }
 .member__links svg { width: 18px; height: 18px; }
 
+/* Funding programme line under the links (logo + name) */
+.member__prog {
+  display: flex; align-items: center; gap: .65rem; position: relative;
+  margin-top: 1rem; padding-top: .9rem; border-top: 1px solid var(--border);
+  text-align: left; font-size: .78rem; line-height: 1.4; color: var(--text-muted);
+}
+.member__prog img { height: 44px; width: auto; flex: none; background: #fff; border-radius: 4px; padding: 2px; }
+
 .team-note { margin-top: 2.5rem; font-size: .9rem; }
