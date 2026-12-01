@@ -76,7 +76,7 @@
     "out.dl": "Descargar",
     "out.mat.author": "Autor",
     "out.mat.funder": "Financiación",
-    "out.funder.text": "Esta página de divulgación y los materiales educativos #1 y #4 a #7 se han creado con financiación del CITT-Espacio («Clúster de Innovación Tecnológica y Talento en tecnologías del Espacio») de la Comunidad de Madrid (CAM).",
+    "out.funder.text": "Esta página de divulgación y los materiales educativos #1, #4, #6 y #7 se han creado con financiación del CITT-Espacio («Clúster de Innovación Tecnológica y Talento en tecnologías del Espacio») de la Comunidad de Madrid (CAM).",
 
     /* ------------------------------------------------------------- activities */
     "out.act.h": "Actividades",
@@ -91,7 +91,9 @@
     "out.type.visit.s": "Visita + DIY",
     "out.type.diy": "Actividad DIY",
     "out.more.at": "Ver más en:",
-    "out.p.astro": "unas 15 personas",
+    "out.aol": "Entrada del Aircraft Operations Lab",
+    "out.d.astro.mar": "Participación en la XV Feria Madrid es Ciencia, organizada por la Fundación madri+d: lanzamientos de demostración de cohetes de agua en el exterior de La Nave y presentación del programa STEAM «Astropatrulla Basurilla» (un cuento infantil y un kit para construir y lanzar cohetes de agua) para aulas de primaria, a partir del folleto <a href=\"#mat-5\">#5</a>.",
+    "out.p.astro": "unas 30 personas",
     "out.d.astro": "Actividad DIY en la que los participantes lanzan su propio cohete de agua, a partir del folleto <a href=\"#mat-5\">#5</a>.",
     "out.f.title": "Título",
     "out.f.speaker": "Ponente",
@@ -141,6 +143,8 @@
     "out.i.20": "Página web de la actividad de la Semana de la Ciencia e Innovación 2026 «Controlando CubeSats: los pequeños satélites que usan la tierra para observar la tierra».",
     "out.i.21": "Cartel de la Semana de la Ciencia y la Innovación 2026, 16–29 de noviembre de 2026.",
     "out.i.22": "Página web de la I Feria del Espacio de Madrid, Kinépolis, 29 de noviembre de 2026.",
+    "out.i.23": "Montaje de la actividad de la Semana de la Ciencia e Innovación 2026 en el CSAT: cartel, fotos de la presentación y de la visita al laboratorio, y logos de las entidades organizadoras y financiadoras.",
+    "out.i.24": "Cartel de la Semana de la Ciencia y la Innovación 2025, 3–16 de noviembre de 2025.",
 
     /* ---------------------------------------------------------- keep exploring */
     "out.links.h": "Sigue explorando",
